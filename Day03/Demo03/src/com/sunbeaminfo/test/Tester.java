@@ -6,11 +6,11 @@ public class Tester {
 
 	public static void main(String[] args) {
 		Employee employee = new Employee();
-     
-		System.out.printl
 
-				     stem.out.println(emplo
-				     stem.out.prin
+		System.out.println(employee.empid);
+		System.out.println(employee.name);
+		System.out.println(employee.salary);
+		System.out.println(employee.address);
+	}
 
-	
 }
